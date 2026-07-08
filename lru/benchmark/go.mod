@@ -4,7 +4,7 @@ go 1.25.10
 
 require (
 	github.com/bluele/gcache v0.0.2
-	github.com/dgraph-io/ristretto/v2 v2.4.0
+	github.com/dgraph-io/ristretto/v2 v2.4.2
 	github.com/hashicorp/golang-lru/v2 v2.0.7
 	github.com/liguangsheng/goost v0.0.0
 )
