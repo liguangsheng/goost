@@ -6,7 +6,7 @@ require (
 	github.com/liguangsheng/goost v0.0.0
 	github.com/stretchr/testify v1.11.1
 	go.uber.org/zap v1.28.0
-	google.golang.org/grpc v1.81.1
+	google.golang.org/grpc v1.82.1
 )
 
 require (
